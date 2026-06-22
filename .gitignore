@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+*.out
+*.exe
+a.out
+*.dSYM/
+
+# Results
+Result*/
+*.csv
+*.dat
+*.log
+
+# System files
+.DS_Store
+.vscode/
+network_generator/generate_networks
+network_generator/test_loader
